@@ -1,16 +1,16 @@
 ---
 name: Maintenance
-about: Plan a routine housekeeping chore.
+about: Describe maintenance work for this repository.
 title: ""
 labels: MAINTENANCE
 assignees: ""
 ---
 
-Write a concise description of the maintenance work that needs to be done.
+What needs to change, and why?
 
 ## Due
 
-What's the deadline for this, if the work needs to be completed by a specific date, eg. before the EOL of a dependency?
+If there is a deadline, give the date and explain what sets it.
 
 ## Steps to complete
 
@@ -20,4 +20,4 @@ What's the deadline for this, if the work needs to be completed by a specific da
 
 ## Additional notes
 
-Add any additional information or context that might help to complete this task.
+Include any links or background that would help someone complete the work.

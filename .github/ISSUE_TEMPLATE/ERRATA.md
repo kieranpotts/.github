@@ -6,20 +6,13 @@ labels: ERRATA
 assignees: ""
 ---
 
-Provide details of the mistake. Include the section, page, or URL.
-
-```
-Alternatively, copy and paste the erroneous text here.
-```
+What is incorrect or unclear? Link to the page or file and identify the
+section. Quote the relevant text if that helps locate it.
 
 ## Correction
 
-Provide details of the correction.
-
-```
-Alternatively, suggest how the erroneous text should be changed.
-```
+What should it say instead?
 
 ## Sources
 
-Provide links to any resources that support the correction.
+Link to any sources that support the correction.

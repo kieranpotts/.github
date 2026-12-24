@@ -1,17 +1,18 @@
 ---
 name: Epic
-about: Create a container for a group of related issues.
+about: Group the issues needed to deliver a shared outcome.
 title: ""
 labels: EPIC
 assignees: ""
 ---
 
-Write a concise description of this epic.
+What will this work deliver, and for whom?
 
 ## Scope
 
-Define the boundaries of this epic.
+What does this epic cover? What falls outside its scope?
 
-## Sub-tasks
+## Sub-issues
 
-List the sub-tasks that are part of this epic. Alternatively, add sub-issues via the GitHub interface.
+Link the issues here or add them as sub-issues in GitHub. Note any work
+that must finish before another issue can start.

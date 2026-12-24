@@ -1,33 +1,35 @@
 ---
 name: Bug
-about: Report an error or regression in an expected behavior.
+about: Report an error or a regression.
 title: ""
 labels: BUG
 assignees: ""
 ---
 
-Write a concise description of the bug.
+What went wrong, and what were you trying to do?
 
 ## Steps to reproduce
 
-1. Go to …
-2. Click on …
-3. Scroll down to …
+Include any setup, inputs, or commands needed to reproduce the problem.
+
+1. …
+2. …
+3. …
 
 ## Outcomes
 
-- **Expected**: …
-
-- **Actual**: …
+- **Expected:** …
+- **Actual:** …
 
 ## Environment
 
-Please describe the environments in which you installed the software, or the client devices from which you accessed it. Example:
+Include the details that apply.
 
-- **OS**: [eg. Windows 10, macOS Sequoia]
-- **Browser**: [eg. Chrome, Firefox]
-- **Version**: [eg. 89]
+- **Software version or commit:** …
+- **Operating system and version:** …
+- **Browser, runtime, or device and version:** …
 
-## Additional artifacts
+## Supporting evidence
 
-Please attach screenshots, stderr output, or other artifacts that may help the project's maintainers to diagnose the issue.
+Attach relevant error messages, logs, or screenshots. Remove secrets and
+personal information before sharing.

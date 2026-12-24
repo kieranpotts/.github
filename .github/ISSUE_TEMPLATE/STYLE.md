@@ -1,61 +1,41 @@
 ---
 name: Style
-about: Suggest code formatting improvements (whitespace, indentation, style).
+about: Suggest changes to code formatting or style.
 title: ""
 labels: STYLE
 assignees: ""
 ---
 
-Write a concise description of the formatting issues in the codebase.
+Which formatting or style issue should we address?
 
-> **Note**: This issue type covers low-level code formatting concerns only—whitespace, indentation, line wrapping, and code style. For structural improvements to code design, logic, or architecture, use the `REFACTORING` issue type instead.
+> [!NOTE]
+> For changes to code structure or logic, use the `REFACTORING` template
+> if behavior stays the same.
 
 ## Scope
 
-List the specific files, directories, or code sections targeted for formatting improvements. Examples:
-
-- Apply `prettier` to `src/` directory.
-- Enforce consistent indentation in test files.
-- Standardize import order across the codebase.
-- Format docstrings to match style guide.
+Which files or directories need changes?
 
 ## Current state
 
-Describe the formatting inconsistencies or issues, eg.:
-
-- Lines exceeding the column limit.
-- Inconsistent whitespace or indentation.
-- Deviations from the project's style guide.
-- Formatter (eg. `prettier`, `black`, `gofmt`) would produce changes.
+Show an example of the inconsistency, such as mixed indentation or
+different import orders.
 
 ## Desired state
 
-Specify the desired formatting standard after improvements, eg.:
-
-- All code formatted by `prettier` with project config.
-- Consistent 2-space indentation throughout.
-- Line length capped at 80 characters.
-- Adherence to style guide rules.
+How should the example look? Link to the relevant style guide or
+formatter configuration.
 
 ## Automated tooling
 
-List any formatting tools or linters that could automate this work, eg.:
-
-- `prettier` for JavaScript/TypeScript.
-- `black` for Python.
-- `gofmt` for Go.
-- `eslint --fix` for code style.
-
-If automation is available, describe whether a single tool run can fix all issues, or if manual adjustments will be needed afterward.
+Which formatter or linter can apply the change? Include the command and
+identify any manual edits needed afterward.
 
 ## Impact
 
-Briefly describe any impact on the codebase:
-
-- No behavioral changes expected (formatting only).
-- May affect line counts in blame/history.
-- Potential merge conflicts with in-flight feature branches.
+Could the changes conflict with work in progress or make file history
+harder to follow? Confirm that behavior will stay the same.
 
 ## Additional notes
 
-Add any other context, style guide references, or links to discussions about formatting standards.
+Include any links to earlier discussions or examples.

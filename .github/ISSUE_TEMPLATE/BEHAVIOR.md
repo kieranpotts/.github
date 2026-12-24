@@ -1,37 +1,40 @@
 ---
 name: Behavior
-about: Propose an idea for a new or improved operation or user-facing feature.
+about: Propose a new feature or a change to existing behavior.
 title: ""
 labels: BEHAVIOR
 assignees: ""
 ---
 
-Write a concise description of the operation or feature you're proposing.
+What should users be able to do?
 
 Discussion thread: [Link]
 
+## Motivation
+
+Who needs this change? Describe the problem and give an example of how the
+change would help.
+
 ## Requirements
 
-Outline any specific requirements or criteria for the feature, including performance considerations, compatibility with existing systems, or any other relevant factors.
+What should happen in the example above? Include acceptance criteria and
+any performance or compatibility constraints.
 
 ## Mock-ups
 
-If applicable, include mock-ups or other design artifacts that help to illustrate the proposed changes.
-
-## Motivation
-
-Why should this change be made? What problem does it solve, and for whom? What are the use cases? What is the expected outcome for the business and/or its customers?
+Attach sketches, mock-ups, or diagrams if they help explain the proposal.
 
 ## Impact
 
 HIGH | MEDIUM | LOW
 
-List the components or modules that are expected to need to be changed to implement the described operations and behaviors. Mention any tools, techniques, or methodologies that may be useful to support the implementation. Identify any dependencies that need to be considered. WHich actors, user journeys, and domain model entities would be affected?
+Which users, journeys, and parts of the system would be affected? Explain
+the rating and identify any dependencies.
 
 ## Alternatives
 
-What other approaches were considered, if any? Why is this approach preferred?
+What other approaches did you consider? Why do you prefer this one?
 
 ## Additional notes
 
-Any open questions, risks, or context that would help stakeholders evaluate this proposal.
+Include open questions, risks, or links that would help reviewers.

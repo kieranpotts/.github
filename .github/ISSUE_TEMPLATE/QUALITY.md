@@ -1,41 +1,45 @@
 ---
 name: Quality
-about: Define a constraint on the system's dynamic quality attributes (latency, availability, security, etc.).
+about: Propose a measurable change to a runtime quality such as latency or availability.
 title: ""
 labels: QUALITY
 assignees: ""
 ---
 
-Write a concise description of the proposed improvements to the system's runtime quality attributes.
+Which quality of the system should improve?
 
 Discussion thread: [Link]
 
+## Motivation
+
+Who is affected, and how would the improvement help them?
+
 ## Current state
 
-Describe the current state of the relevant non-functional quality attributes, eg. security, availability, or latency. If possible, provide current performance metrics, eg. response time, throughput, or CPU usage.
+What happens today? Include baseline measurements and the conditions
+under which you collected them, if available.
 
 ## Desired state
 
-Define the criteria for considering the improvements to be successful. If possible, specify measurable metrics.
+What target would meet the need? Specify the metric, threshold, and
+conditions. For example, 95% of requests should finish within 300 ms
+at 200 requests per second.
 
 ## Validation
 
-Describe the testing strategy that will be used to validate the improvements, eg. benchmarking, stress tests, security tests. Establish a baseline for comparison.
-
-## Motivation
-
-Why should this change be made? What problem does it solve, and for whom? What is the expected outcome for the business and/or its customers?
+How will you compare the result with the baseline? Describe the tests,
+workload, and tools you plan to use.
 
 ## Impact
 
 HIGH | MEDIUM | LOW
 
-List the components or modules that are expected to need to be changed to achieve the desired improvements. Mention any tools, techniques, or methodologies to be used, eg. code profiling, load testing, or security auditing. Identify any dependencies that need to be considered, too.
+Explain the rating. Which components and dependencies would be affected?
 
 ## Risks
 
-Identify potential risks. For each risk, describe possible mitigation strategies.
+What could go wrong? How could you reduce each risk?
 
 ## Additional notes
 
-Any open questions, risks, or context that would help stakeholders evaluate this proposal.
+Include any open questions or links that would help reviewers.

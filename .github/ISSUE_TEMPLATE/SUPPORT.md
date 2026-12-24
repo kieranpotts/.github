@@ -1,17 +1,22 @@
 ---
 name: Support
-about: Request technical help.
+about: Ask for technical help.
 title: ""
 labels: SUPPORT
 assignees: ""
 ---
 
-Write your support request here.
+What are you trying to do, and where are you stuck?
+
+## What you tried
+
+Describe the steps you took and what happened. Include relevant versions
+and any error messages, with secrets and personal information removed.
 
 ## Checklist
 
-Please check the boxes `[x]`:
+Mark the sources you have already checked. Link to anything relevant.
 
-- [ ] I have tried to find a solution in the documentation.
-- [ ] I have searched for similar questions in this issue tracker.
-- [ ] I have looked elsewhere online, such as StackOverflow.
+- [ ] Project documentation
+- [ ] Similar questions in this issue tracker
+- [ ] Other resources, such as Stack Overflow

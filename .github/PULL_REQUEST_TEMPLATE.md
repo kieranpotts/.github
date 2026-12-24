@@ -1,22 +1,31 @@
+What changed, and why? Mention any impact on users or existing workflows.
+
 Resolves #[issue]
 
-Write a brief summary of the changes included in this PR.
+## Verification
+
+How did you check the change? Include the commands or manual steps you
+used, the results, and anything you could not verify.
+
+----
 
 ## Checklist
 
-### Required
+### Prepare for review
 
-- [ ] I accept the terms of the Contributor License Agreement.
-- [ ] The program compiles without errors (`npm run build`).
-- [ ] All runtime tests are passing (`npm run test`).
+Mark the checks you completed. Note any remaining work above.
 
-### Optional
+- [ ] I added or updated automated tests.
+- [ ] I checked the change manually.
+- [ ] I updated the relevant documentation.
+- [ ] I ran the project's linter.
+- [ ] I checked the changes against the project's style guide.
+- [ ] I verified the build artifacts.
 
-Please mark `[x]` all that apply. This will help the maintainers of the project to understand what work is outstanding before your changes can be merged.
+### Before merging
 
-- [ ] My changes are covered by automated tests.
-- [ ] I have manually tested my changes.
-- [ ] I have updated the relevant documentation.
-- [ ] I have run the linter.
-- [ ] I have checked my coding style against this project's conventions.
-- [ ] The build script produces valid artifacts.
+Complete each required check that applies to this repository.
+
+- [ ] I accept the terms of the project's contributor license agreement.
+- [ ] The project builds without errors.
+- [ ] All runtime tests pass.

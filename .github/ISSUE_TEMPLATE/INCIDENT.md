@@ -1,37 +1,41 @@
 ---
 name: Incident
-about: Log an event that unexpectedly disrupted or degraded production services.
+about: Record a disruption to a production service.
 title: ""
 labels: INCIDENT
 assignees: ""
 ---
 
-Write a short description of this incident. Include the date and time of the incident, what happened, and how it was discovered.
+What happened, when did it start, and how was it detected?
 
 ## Impact
 
-List the systems, applications, or services affected by the incident. Describe how users were impacted, eg. downtime, latency, or data loss.
+Which services and users were affected? Describe the duration and extent
+of any downtime, delays, or data loss.
 
 ## Timeline
 
-Record when the incident was first detected, how it was discovered (eg. through monitoring tools or user reports), and write a chronology of actions taken to address the incident.
+List events in order, including detection, response, and recovery. Give
+the date, time, and time zone for each event.
 
 ## Analysis
 
-Write an analysis of the cause of the incident. Include other contributing factors, besides the root cause.
+What caused the incident? Which factors made it worse or delayed recovery?
+Identify any questions that remain open.
 
 ## Resolution
 
-Describe the immediate fixes applied to resolve the incident.
+What restored service? How did you confirm recovery?
 
 ## Communication
 
-List the stakeholders who were informed about the incident, including a summary of communications sent to users or internal teams (eg. status dashboard updates, email notifications).
+Who received updates, and when? Summarize the messages or link to them.
 
-## Mitigation strategies
+## Follow-up actions
 
-Summarize the actions to be taken following the post-mortem analysis. These should be focused on long-term mitigation strategies to prevent similar incidents from recurring in the future, rather than the immediate fixes applied to resolve this particular incident.
+What could prevent a similar incident or reduce its impact? Link to the
+issues tracking that work.
 
-## Additional Information
+## Additional notes
 
-Add any additional information or context that may be relevant. Add links to any relevant documentation or reports related to this incident.
+Include any relevant reports, dashboards, or other background.
