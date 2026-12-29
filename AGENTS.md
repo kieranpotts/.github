@@ -25,6 +25,11 @@ Actions workflows in other repositories.
 - [**`.github/workflows/`**](./.github/workflows/) — GitHub Actions workflows:
   `push-labels`, `flag-stale-issues`, `validate-commit-messages`.
 
+## Tools
+
+- **`make format`** — Format the Markdown files, in place. To format only some
+  files, run `./run/format <file>...` directly.
+
 ## Rules
 
 - MUST keep `.github/labels.json` as the single source of truth for labels.
